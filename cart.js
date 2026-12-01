@@ -1,2 +1,2 @@
 addToCart(item)
-log(item)
+console.log(item)
