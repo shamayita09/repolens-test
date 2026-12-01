@@ -1,1 +1,2 @@
 addToCart(item)
+log(item)
